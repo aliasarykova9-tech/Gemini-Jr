@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Jr</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Бургер-кнопка -->
+<div class="burger-menu" id="burger-btn">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- Боковая панель истории -->
+<div class="sidebar" id="sidebar">
+    <h2>История</h2>
+    <div id="history-list"></div>
+</div>
+
+    <div class="chat-container">
+        <header>
+            <h1>Gemini <span>Jr</span></h1>
+        </header>
+        <div id="chat-box" class="chat-box"></div>
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Спроси о чем угодно...">
+            <button id="send-btn">Отправить</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
